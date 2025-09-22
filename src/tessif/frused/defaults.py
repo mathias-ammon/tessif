@@ -464,7 +464,7 @@ registered_plugins = {
     # omeof
     "tessif-oemof-4-4": "tessif-oemof-4-4",
     "oemof-4.4": "tessif-oemof-4-4",
-    "omeof-latest": "tessif-oemof-4-4",
+    "oemof-latest": "tessif-oemof-4-4",
     "oemof": "tessif-oemof-4-4",
     "omf": "tessif-oemof-4-4",
     # pypsa
